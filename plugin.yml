@@ -1,0 +1,7 @@
+name: Parkour
+version: 1.0.0
+main: main.mjs
+commands:
+  parkour:
+    description: Паркур на время
+    usage: /parkour

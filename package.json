@@ -1,0 +1,21 @@
+{
+  "name": "graaly-parkour",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/run.test.mjs"
+  },
+  "dependencies": {
+    "@graaly/react": "file:.graaly-sdk/runtime/sdk/react",
+    "graaly": "file:.graaly-sdk/runtime/sdk/typescript",
+    "react": "19.2.0",
+    "react-reconciler": "0.33.0"
+  },
+  "overrides": {
+    "react": "$react"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}
